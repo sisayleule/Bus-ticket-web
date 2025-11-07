@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style/style.css">
+  <title>Bus Ticket website</title>
+</head>
+<body>
+   <header>
+    <div class="header">
+      <div class="left-section">
+        <!-- keep your image file path; change if image is in subfolder -->
+        <img class="logo" src="logo.jpeg" alt="Company logo">
+      </div>
+
+      <nav class="middle-section">
+        <div class="nav-links" role="navigation" aria-label="Main">
+          <a class="links" href="home.html">HOME</a>
+          <a class="links" href="about.html">ABOUT</a>
+          <a class="links" href="bilong.html">BLOG</a>
+          <a class="links" href="service.html">SERVICE</a>
+          <a class="links" href="contact.html">CONTACT</a>
+        </div>
+      </nav>
+
+      <div class="right-section">
+        <button class="btn">Log in</button>
+        <button class="btn primary">Sign up</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page" role="main">
+    <!-- SIDEBAR FORM -->
+    <aside class="side-bar" aria-labelledby="reservation-title">
+      <h2 id="reservation-title">Bus Ticket Reservation</h2>
+
+      <div class="form-row">
+        <label for="name">Full name</label>
+        <input id="name" type="text" class="select-name" placeholder="Your full name">
+      </div>
+
+      <div class="form-row">
+        <label for="phone">Phone Number</label>
+        <input id="phone" type="text" class="select-number" placeholder="+251 ...">
+      </div>
+
+      <div class="form-row">
+        <label for="email">Your Email</label>
+        <input id="email" type="text" class="select-email" placeholder="you@example.com">
+      </div>
+
+      <div class="form-row">
+        <label>Route</label>
+        <div class="two-cols">
+          <div>
+            <label for="from" style="font-weight:600;font-size:13px">From</label>
+            <select id="from" class="select">
+              <option>Select City</option>
+              <option>Addis Abeba</option>
+              <option>Hawassa</option>
+              <option>Arba Minch</option>
+              <option>Dese</option>
+              <option>Jimma</option>
+              <option>Dila</option>
+              <option>Gonder</option>
+              <option>Adama</option>
+              <option>Jijiga</option>
+              <option>Dire Dawa</option>
+              <option>Harer</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="to" style="font-weight:600;font-size:13px">To</label>
+            <select id="to" class="select">
+              <option>Select City</option>
+              <option>Addis Abeba</option>
+              <option>Hawassa</option>
+              <option>Arba Minch</option>
+              <option>Dese</option>
+              <option>Jimma</option>
+              <option>Dila</option>
+              <option>Gonder</option>
+              <option>Adama</option>
+              <option>Jijiga</option>
+              <option>Dire Dawa</option>
+              <option>Harer</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-row two-cols">
+        <div>
+          <label for="depart">Departure</label>
+          <input id="depart" type="date" class="select1">
+        </div>
+        <div>
+          <label for="arrive">Arrival</label>
+          <input id="arrive" type="date" class="select1">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label for="bus">Select Bus</label>
+        <select id="bus" class="select-bus">
+          <option>Select Bus</option>
+          <option>Selam Bus</option>
+          <option>Birhan Bus</option>
+          <option>Golden Bus</option>
+          <option>Odda Bus</option>
+          <option>Abay Bus</option>
+          <option>Zemene Bus</option>
+          <option>Absinya Bus</option>
+          <option>Ethio Bus</option>
+          <option>Awash</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="pass">Number of passengers</label>
+        <select id="pass" class="select-pass">
+          <option>Select number</option>
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+        </select>
+      </div>
+
+      <button class="button-book" type="button">Submit Now</button>
+    </aside>
+
+    <!-- MAIN HERO -->
+    <section class="main" aria-label="Hero">
+      <div class="text">
+        <h1 class="title">Welcome to our bus ticket</h1>
+        <h2 class="title1">booking website</h2>
+        <p class="title2">Quick booking, flexible schedules, and modern buses. Choose a route, select a seat, and travel comfortably.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
